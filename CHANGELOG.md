@@ -2,6 +2,9 @@
 All notable changes to this project will be documented in this file.
 Use this template to document a release.
 
+## [0.0.5] - 2026-07-27
+Additional data formats; Improve tutorials and docs; minor bugfixes; wheel bug addressed; brotli security vulnerability addressed
+
 ## [0.0.4] - 2024-12-13
 Various bug fixes; improved tutorials and docs; 
 
